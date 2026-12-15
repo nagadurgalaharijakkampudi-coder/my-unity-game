@@ -1,0 +1,28 @@
+# Unity .gitignore
+# Library, Temp, Build files ni GitHub lo vadhu - anni pedha files
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# MemoryCaptures
+[Mm]emoryCaptures/
+
+# Asset meta data - Unity auto generate chesthundi
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crashlytics
+crashlytics-build.properties
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# But WebGL Build lo index.html matram kavali
+!Build/WebGL/index.html
